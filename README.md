@@ -16,9 +16,9 @@
 + 一些常用的组件
 
 ## 使用示例
-+ 客户端 https://github.com/zhandouxiaojiji/bamboo-sample
-+ 服务端 https://github.com/zhandouxiaojiji/bewater-sample
-+ 完整项目示例 https://github.com/zhandouxiaojiji/mini-sample
++ 客户端 https://github.com/xcoding1024/bamboo-sample
++ 服务端 https://github.com/xcoding1024/bewater-sample
++ 完整项目示例 https://github.com/xcoding1024/mini-sample
 
 ## rpc请求
 为了代码有更高的可读性，本项目尽量少用回调函数，改为同步调用，就是es6中的Promise，有点类似rpc服务。您会在示例里发现大量像这样的代码:
@@ -111,7 +111,7 @@ ConsoleService.addCmd("gmtest", (arg1, arg2) => {
 + 行为树框架
 
 ## 周边插件
-+ [九宫格插件](https://github.com/zhandouxiaojiji/slicer-plugin)
++ [九宫格插件](https://github.com/xcoding1024/slicer-plugin)
 
 # CocosCreator Minigame Framework
 You know baby, This bamboo is longer, more flexible, and very much alive -- Bruce Lee
